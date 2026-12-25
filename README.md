@@ -1,16 +1,16 @@
 # The Wallpaper Collection
 
 <p align="center">
-  <strong>Eight years of desktop taste — one repo. ~6.1 GiB of media. 2,789 images + 18 videos. 29 flat shelves, zero subfolders.</strong><br>
+  <strong>Eight years of desktop taste — one repo. ~6.0 GiB of media. 2,770 images + 18 videos. 31 flat shelves, zero subfolders.</strong><br>
   <sub>八年策展 · 一个仓库 · 每层只有一级文件夹 · 拿来即用 · 不必再乱搜壁纸</sub>
 </p>
 
 <p align="center">
   <a href="https://github.com/MilesCorporate/The-Wallpaper-Collection/stargazers"><img src="https://img.shields.io/github/stars/MilesCorporate/The-Wallpaper-Collection?style=for-the-badge&logo=github&label=Stars&color=ffcc00" alt="GitHub stars"></a>
   <a href="https://github.com/MilesCorporate/The-Wallpaper-Collection/network/members"><img src="https://img.shields.io/github/forks/MilesCorporate/The-Wallpaper-Collection?style=for-the-badge&logo=github&label=Forks&color=4078c0" alt="GitHub forks"></a>
-  <img src="https://img.shields.io/badge/images-2%2C789-blue?style=for-the-badge" alt="2789 images">
-  <img src="https://img.shields.io/badge/size-6.1%20GiB-9b59b6?style=for-the-badge" alt="6.1 GiB media">
-  <img src="https://img.shields.io/badge/folders-29-2ecc71?style=for-the-badge" alt="29 folders">
+  <img src="https://img.shields.io/badge/images-2%2C770-blue?style=for-the-badge" alt="2770 images">
+  <img src="https://img.shields.io/badge/size-6.0%20GiB-9b59b6?style=for-the-badge" alt="6.0 GiB media">
+  <img src="https://img.shields.io/badge/folders-31-2ecc71?style=for-the-badge" alt="31 folders">
   <img src="https://img.shields.io/badge/depth-1%20level-e67e22?style=for-the-badge" alt="One folder level">
 </p>
 
@@ -24,6 +24,24 @@
 </p>
 
 > [!IMPORTANT]
+> **2026-12-24 · Device lanes: explicit phone, tablet/iPad and ultrawide cuts now live by device.**
+> Created `Tablet Wallpapers` (**54 images / 107.2 MiB**). Moved **96 files / 193.6 MiB** without changing image data or filenames: **22** into `Phone Wallpapers` (now **195 images / 133.6 MiB**), **54** into `Tablet Wallpapers`, and **20** into `Ultrawide Wallpapers` (now **213 images / 535.3 MiB**). GTA VI device cuts plus the tablet-only iPad sets are now together by screen; desktop masters, neutral landscape/portrait/square cuts, colourways and mirrors stay with their original shelves. **31 flat shelves, 2,770 images, 18 videos, 6.02 GiB; no file lost.**
+>
+> **2026-12-24 · 按设备归位：明确标注的手机、平板/iPad 与超宽版现在归入对应设备夹。**
+> 新建 `Tablet Wallpapers`（**54 张 / 107.2 MiB**）。迁移 **96 个文件 / 193.6 MiB**，文件内容与文件名不变：**22** 张到 `Phone Wallpapers`（现 **195 张 / 133.6 MiB**）、**54** 张到 `Tablet Wallpapers`、**20** 张到 `Ultrawide Wallpapers`（现 **213 张 / 535.3 MiB**）。GTA VI 的设备版与散在年度架的 iPad 专属图按屏幕归位；桌面母版、未标设备的中性 landscape/portrait/square 版式、配色和镜像仍留在原架。**31 个扁平文件夹、2,770 张图片、18 个视频、6.02 GiB，无文件丢失。**
+>
+> **2026-12-24 · Verified dedupe: 44 duplicate files / 110.9 MiB removed; better versions kept.**
+> Compared thumbnails across **2,814 images** and verified decoded pixels for the candidate groups. Six groups were pixel-identical after decoding but differed in container or metadata. The rest were duplicate or lower-detail exports of the same artwork: seven old macOS 6K copies now covered by `macOS-Collections` official masters, ten 1920×707 The Crew 2 covers now represented by the 3840×1414 set in `Ultrawide Wallpapers`, one duplicate TC2 social banner, and other lower-quality copies. Mirrored, palette, and device-size sets were kept as intentional variants. The stray PNG-in-a-`.jpeg` room image was removed in favour of its WebP (PSNR 44.1 dB); an attributed, sRGB Fabrizio Conti version replaced the uncredited copy. **2,814 → 2,770 images; 6.13 → 6.02 GiB.** That pass left **30 shelves**, 18 videos, no subfolders and no PNG files; the later device pass added a shelf.
+>
+> **2026-12-24 · Housekeeping + new shelf: `WindowsWallpaper` — 10 Windows wallpaper variants, flat on arrival and converted to WebP q92.**
+> The `WP12` set is a new top-level shelf of **10 PNGs**: **dark / light × 5 accents** (monochrome + blue, green, orange, purple) at **4000×4000** (RGBA, every alpha channel fully opaque → RGB; the two ICC profiles kept). Re-encoded to **WebP q92**: **77.8 → 1.9 MiB**, PSNR 44.6–54.2 dB. The **8 new `2026 Wallpaper` images** (Nov 24) and **7 new `Ultrawide Wallpapers` images** (Nov 30) were already in the right lanes and are now counted; the stray `.DS_Store` is gone. After the later dedupe and device passes, repo is **31 shelves / 2,770 images + 18 videos / ~6.0 GiB**, still zero subfolders and zero PNG files.
+>
+> **2026-12-24 · 去重：44 个重复副本 / 110.9 MiB，保留更高质量的对应版本。**
+> 核对全库 **2,814 张**图片的缩略图，并对候选组核验解码像素：6 组解码后逐像素相同但封装或元数据不同；其余为同画作的重复或低清导出——包括 7 张已由 `macOS-Collections` 官方 6K 母版覆盖的旧副本、`Ultrawide Wallpapers` 中 3840×1414 套已覆盖的 10 张 The Crew 2 低清横幅及 1 张重复社交横幅。镜像、配色和设备多尺寸套装仍按有意变体保留。`room` 的误标 PNG 删除并保留轻量 WebP（PSNR 44.1 dB）；有 Fabrizio Conti 署名且 sRGB 的版本替换无署名旧副本。**2,814 → 2,770 张，6.13 → 6.02 GiB。** 该次去重后仍为 **30 个文件夹**、18 个视频、零子文件夹、零 PNG；后续设备归类另增 1 个文件夹。
+>
+> **2026-12-24 · 大扫除 + 新夹：`WindowsWallpaper` — 10 张 Windows 壁纸，以新的顶层文件夹入库，10 张直接平铺，已转 WebP q92。**
+> `WP12` 系列：**深色 / 浅色 × 5 种配色**（无彩 + 蓝、绿、橙、紫），均为 **4000×4000**（RGBA 的 alpha 全为 255 → 不透明 RGB，两张保留 ICC 描述文件）。已转 **WebP q92**：**77.8 → 1.9 MiB**，PSNR 44.6–54.2 dB。11 月 24 日新增的 **8 张 `2026 Wallpaper`** 与 11 月 30 日新增的 **7 张 `Ultrawide Wallpapers`** 原本就在正确分区，现已计入；根目录的 `.DS_Store` 已清理。经下方去重与设备归类，现为 **31 个文件夹 / 2,770 张图片 + 18 个视频 / 约 6.0 GiB**，仍然零子文件夹、零 PNG。
+>
 > **2026-11-20 · New shelf: `GTAVI_Artwork_Wallpapers` — 146 images, flattened on arrival.**
 > The **Grand Theft Auto VI** artwork drop (Rockstar's official key art, postcards, album art, posters) arrived as **29 nested folders**. They were flattened into the shelf's top level, so it is now a **29th one-level shelf** — **19 sets in all six format cuts** (`landscape` 3840×2160, `portrait` 2160×3840, `phone` 2160×4800, `tablet` 3840×3840, `square` 2160×2160, `ultrawide` 5120×2160), `Jason_and_Lucia_02` with a second phone cut, **6 `*_With_Logos` variants** in three cuts each, the album cover, and 4 print-size posters up to 5775×7900.
 >
@@ -52,7 +70,7 @@
 
 ### Your screen deserves better than a search result
 
-Most wallpaper repos are a dump of random downloads — mislabeled files, duplicate resolutions, no story. **The Wallpaper Collection** is the opposite: a **personal museum** built since **2018**, organized into **29 top-level shelves** whose only job is to be *selectable*: one folder, one vibe, every image directly inside it.
+Most wallpaper repos are a dump of random downloads — mislabeled files, duplicate resolutions, no story. **The Wallpaper Collection** is the opposite: a **personal museum** built since **2018**, organized into **31 top-level shelves** whose only job is to be *selectable*: one folder, one vibe, every image directly inside it.
 
 Clone it once. Browse by mood, device, or era. Stop hunting the same Unsplash tab every Monday.
 
@@ -68,8 +86,8 @@ Clone it once. Browse by mood, device, or era. Stop hunting the same Unsplash ta
 |--------|------------|
 | **Bookmark** | [**Star the repo**](https://github.com/MilesCorporate/The-Wallpaper-Collection/stargazers) — stay updated, boost visibility |
 | **Own a copy** | [**Fork**](https://github.com/MilesCorporate/The-Wallpaper-Collection/fork) — full collection under *your* GitHub (backup + customize) |
-| **Use locally** | Clone (media files ~6.1 GiB, Git history included in the clone) |
-| **Use on macOS** | *System Settings → Wallpaper → Add Folder…* → any of the 29 shelves |
+| **Use locally** | Clone (media files ~6.0 GiB, Git history included in the clone) |
+| **Use on macOS** | *System Settings → Wallpaper → Add Folder…* → any of the 31 shelves |
 
 ```bash
 # Clone the full collection
@@ -93,21 +111,22 @@ The macOS wallpaper pane reads **one folder**, not a tree. Point it at a folder 
 
 ```
 The-Wallpaper-Collection/
-├── 2018-2020 Wallpaper/      ← 603 images, directly inside
-├── 2021 Wallpaper/           ← 318 images + 18 videos, directly inside
-├── 2022 Wallpaper/           ← 151 images
-├── GTAVI_Artwork_Wallpapers/ ← 146 images, directly inside
-├── …                         ← 23 more shelves, same rule
-├── Ultrawide Wallpapers/     ← 186 images
-├── Phone Wallpapers/         ← 173 images
+├── 2018-2020 Wallpaper/      ← 580 images, directly inside
+├── 2021 Wallpaper/           ← 310 images + 18 videos, directly inside
+├── 2022 Wallpaper/           ← 145 images
+├── GTAVI_Artwork_Wallpapers/ ← 85 images, directly inside
+├── …                         ← 24 more shelves, same rule
+├── Ultrawide Wallpapers/     ← 213 images
+├── Phone Wallpapers/         ← 195 images
+├── Tablet Wallpapers/        ← 54 images
 ├── README.md
 └── scripts/                  ← tooling, not wallpapers
 ```
 
 **The rule:** `Shelf/` contains images; it never contains a folder.
 
-- **29 shelves, one level, no exceptions.** Adding a subfolder is a bug, not a style choice.
-- **Every shelf is a valid wallpaper album.** 1 file or 603 — the folder itself is the unit macOS understands.
+- **31 shelves, one level, no exceptions.** Adding a subfolder is a bug, not a style choice.
+- **Every shelf is a valid wallpaper album.** 1 file or 580 — the folder itself is the unit macOS understands.
 - **Shells get simpler too.** No `**` globs, no `find -maxdepth` guesswork: `ls "Ultrawide Wallpapers"` is the whole lane.
 
 ### Make it a macOS wallpaper album in 20 seconds
@@ -146,7 +165,7 @@ Pick one lane. Star the repo if it lands. Fork when you want your own vault.
 | **New machine** | `2026 Wallpaper` → `2025 Wallpaper` → `macOS-Collections` → `Apple Park` | Fresh 4K/5K/6K setup, Mac or PC |
 | **Ultrawide / sim racing** | `Ultrawide Wallpapers` → `2026 Wallpaper` (F1, automotive) | 21:9 / 32:9 monitors |
 | **Vibe / fandom** | `黑猫的野望壁纸包` · `2021 Wallpaper` (Cyberpunk) · `Phone Wallpapers` (Artemis II) | Anime, Night City, NASA |
-| **Game art, every screen** | `GTAVI_Artwork_Wallpapers` (one folder, six aspect ratios) | GTA VI, Vice City, multi-device setup |
+| **Every screen** | `Phone Wallpapers` · `Tablet Wallpapers` · `Ultrawide Wallpapers` | One folder per screen family; includes matching GTA VI cuts |
 | **Automotive / design** | `BugattiDestrier` · `2026 Wallpaper` (search F1, Audi, Mercedes-AMG) | Hypercars, racing, industrial design |
 
 ---
@@ -165,7 +184,7 @@ Pick one lane. Star the repo if it lands. Fork when you want your own vault.
 
 ### Fork — make it yours
 
-- **Personal backup** of ~6.1 GiB of media / 2,789 images + 18 videos on *your* account
+- **Personal backup** of ~6.0 GiB of media / 2,770 images + 18 videos on *your* account
 - **Customize** — keep only the years/themes you love  
 - **Contribute back** — PR new wallpapers into the shared museum  
 - **Share** — point friends to *your* fork with your own notes  
@@ -180,7 +199,7 @@ Know someone still using a blurry Pinterest crop? Send them:
 
 Tweet / post template:
 
-> 8 years of curated wallpapers — 2,789 images + 18 videos, Cyberpunk, GTA VI, NASA Artemis II, Bugatti, anime, macOS 6K collections. 29 flat folders, no subfolders. Free repo.
+> 8 years of curated wallpapers — 2,770 images + 18 videos, Cyberpunk, GTA VI, NASA Artemis II, Bugatti, anime, macOS 6K collections. 31 flat folders, no subfolders. Free repo.
 > https://github.com/MilesCorporate/The-Wallpaper-Collection
 
 ---
@@ -189,12 +208,12 @@ Tweet / post template:
 
 | What you get | Why it matters |
 |--------------|----------------|
-| **Curated, not scraped** | Every one of the 29 shelves has a reason to exist — annual archive, brand drop, or dedicated aesthetic lane |
+| **Curated, not scraped** | Every one of the 31 shelves has a reason to exist — annual archive, brand drop, or dedicated aesthetic lane |
 | **Flat, not nested** | One folder level means the macOS wallpaper pane, Windows slideshow and every folder picker can actually see the images |
 | **Resolution-ready** | From 1080p classics to **4K / 5K / 6K / 8K** and **ultrawide (3440×1440+)**, including Formula 1, automotive, and Mac-native masters |
-| **Device-aware sets** | iPad (YTECHB), iPhone 12 official, ultrawide packs, dark/light **paired** macOS gradients |
-| **Culture + craft** | Cyberpunk corp factions, anime opus (**190** pieces), Apple Park **HEIC** campus set, **Artemis II** lunar flyby, and a dedicated **Bugatti** drop |
-| **Living archive** | **2026** alone is **500.7 MiB / 222 images** — the active growth lane, not a stale snapshot |
+| **Device-aware sets** | `Phone` (195), `Tablet` (54) and `Ultrawide` (213) wallpapers — device cuts sorted by screen family |
+| **Culture + craft** | Cyberpunk corp factions, anime opus (**189** pieces), Apple Park **HEIC** campus set, **Artemis II** lunar flyby, and a dedicated **Bugatti** drop |
+| **Living archive** | **2026** alone is **524.3 MiB / 225 images** — the active growth lane, not a stale snapshot |
 
 ---
 
@@ -203,15 +222,16 @@ Tweet / post template:
 | Metric | Value |
 |--------|-------|
 | **Collection span** | 2018 → 2026 |
-| **Top-level categories** | **29** folders |
+| **Top-level categories** | **31** folders |
 | **Folder depth** | **1 level** — no subfolders, by design |
-| **Working-tree media size** | **~6.1 GiB** (images and videos) |
-| **Image files** | **2,789** (JPG, WebP, HEIC, HEIF — PNG retired to WebP) |
+| **Working-tree media size** | **~6.0 GiB** (images and videos) |
+| **Image files** | **2,770** (JPG, WebP, HEIC, HEIF — PNG retired to WebP) |
 | **Video files** | **18** (MOV, iPhone 12 Live set in `2021 Wallpaper`) |
 | **Resolution band** | 1080p through **8K** |
-| **Largest single theme** | `黑猫的野望壁纸包` — **734.4 MiB**, **189** anime wallpapers |
-| **Newest spotlight** | `2026 Wallpaper` — **500.7 MiB**, **222** images |
-| **Newest thematic drop** | `GTAVI_Artwork_Wallpapers` — **146** GTA VI artworks: 19 sets × six cuts, 6 logo variants, album art, 4 posters |
+| **Largest single theme** | `黑猫的野望壁纸包` — **711.3 MiB**, **186** anime wallpapers |
+| **Newest spotlight** | `2026 Wallpaper` — **524.3 MiB**, **225** images |
+| **Newest shelf** | `Tablet Wallpapers` — **54** iPad / tablet editions (107.2 MiB) |
+| **Newest thematic drop** | `GTAVI_Artwork_Wallpapers` — **85** desktop, portrait, square and print originals; device cuts live in their lanes |
 | **Fresh thematic drop** | `BugattiDestrier` — **33** Bugatti Solitaire Destrier wallpapers |
 
 ---
@@ -236,7 +256,8 @@ The-Wallpaper-Collection/
 ├── 📅 Annual shelves (2018–2026)   ← time machine: what was hot each year
 ├── 🎨 Thematic vaults              ← deep dives: brands, games, textures, automotive
 ├── 🖥️ Ultrawide Wallpapers         ← 21:9, 32:9 and panorama, in one lane
-├── 📱 Phone Wallpapers             ← every portrait screen, in one lane
+├── 📱 Phone Wallpapers             ← portrait phone screens, in one lane
+├── 🖊️ Tablet Wallpapers            ← iPad / tablet cuts, in one lane
 ├── 📣 Social Assets                ← avatars, banners, press kits (not wallpapers)
 └── README.md                       ← you are here
 ```
@@ -245,48 +266,50 @@ The-Wallpaper-Collection/
 
 ---
 
-### The 29 shelves, at a glance
+### The 31 shelves, at a glance
 
 #### Annual — a timeline of taste
 
 | Shelf | Images | Size | In one line |
 |-------|-------:|-----:|-------------|
-| `2018-2020 Wallpaper` | 601 | 1009.8 MiB | Foundation era: Fluent, Surface, ROG, MSI, Windows |
-| `2021 Wallpaper` | 318 + 18 video | 774.1 MiB | Gaming renaissance: Cyberpunk factions, iPhone 12 Live |
-| `2022 Wallpaper` | 148 | 274.3 MiB | Quality over quantity |
+| `2018-2020 Wallpaper` | 580 | 969.1 MiB | Foundation era: Fluent, Surface, ROG, MSI, Windows |
+| `2021 Wallpaper` | 310 + 18 video | 743.6 MiB | Gaming renaissance: Cyberpunk factions, iPhone 12 Live |
+| `2022 Wallpaper` | 145 | 271.0 MiB | Quality over quantity |
 | `2023 Wallpaper` | 104 | 226.9 MiB | Modern minimalism |
 | `2024 Wallpaper` | 89 | 225.4 MiB | Diverse fusion, transition year |
-| `2025 Wallpaper` | 207 | 641.6 MiB | The evolution year — best all-round shelf |
-| `2026 Wallpaper` | 222 | 500.7 MiB | Current flagship lane |
+| `2025 Wallpaper` | 179 | 626.3 MiB | The evolution year — best all-round shelf |
+| `2026 Wallpaper` | 225 | 524.3 MiB | Current flagship lane |
 
 #### Device & format lanes
 
 | Shelf | Images | Size | In one line |
 |-------|-------:|-----:|-------------|
-| `Ultrawide Wallpapers` | 186 | 486.0 MiB | Everything ≥ 2.05:1 — 21:9, 32:9, panorama |
-| `Phone Wallpapers` | 173 | 89.8 MiB | iOS, Android, NASA Artemis II, misc — all portrait |
-| `Social Assets` | 125 | 21.2 MiB | Avatars, banners, The Crew 2 press kit — not wallpapers |
+| `Ultrawide Wallpapers` | 213 | 535.3 MiB | Everything ≥ 2.05:1 — 21:9, 32:9, panorama |
+| `Phone Wallpapers` | 195 | 133.6 MiB | iPhone / Android / Artemis II / GTA VI phone cuts — all portrait |
+| `Tablet Wallpapers` | 54 | 107.2 MiB | Explicit iPad / tablet editions — GTA VI 20, YTECHB 25, Stokes 5, iPad originals 4 |
+| `Social Assets` | 124 | 21.0 MiB | Avatars, banners, The Crew 2 press kit — not wallpapers |
 
 #### Thematic vaults, brands & OS-native
 
 | Shelf | Images | Size | In one line |
 |-------|-------:|-----:|-------------|
-| `黑猫的野望壁纸包` | 189 | 734.4 MiB | Anime cathedral — the largest pack |
+| `黑猫的野望壁纸包` | 186 | 711.3 MiB | Anime cathedral — the largest pack |
 | `macOS-Collections` | 16 | 209.1 MiB | Apple's 6K collection stills (up to 6106×4512) |
-| `GTAVI_Artwork_Wallpapers` | 146 | 316.3 MiB | GTA VI official artwork — 19 sets × 6 format cuts, plus posters |
+| `GTAVI_Artwork_Wallpapers` | 85 | 197.1 MiB | GTA VI originals — desktop, portrait, square and print; device cuts live in the 3 device lanes |
 | `BugattiDestrier` | 33 | 141.4 MiB | BUGATTI Solitaire Destrier hypercar drop |
 | `Apple Park` | 9 | 129.3 MiB | HEIC campus architecture |
-| `Stokes` | 10 | 95.8 MiB | Expressive fine-art leaning |
+| `Stokes` | 5 | 53.9 MiB | Expressive fine-art leaning |
 | `Unsplash` | 20 | 77.4 MiB | Photographer-attributed professional work |
 | `CyberPunk Wallpaper` | 29 | 70.3 MiB | Neon noir standalone |
-| `Texture` | 11 | 68.0 MiB | Stone, fabric, metal, organic surfaces |
-| `MKBHDWallpapers` | 26 | 38.6 MiB | Tech aesthetic, 8K polygon, Bleeding Edge |
+| `Texture` | 10 | 64.4 MiB | Stone, fabric, metal, organic surfaces |
+| `MKBHDWallpapers` | 24 | 34.8 MiB | Tech aesthetic, 8K polygon, Bleeding Edge |
 | `CrystalWallpapers` | 22 | 32.1 MiB | Crystal & refraction renders |
 | `Windows11-DefaultWallpaper` | 34 | 25.4 MiB | Theme A–D, 4K, touch keyboard, Spotlight |
+| `WindowsWallpaper` | 10 | 1.9 MiB | WP12 set — dark/light × 5 accents, 4000×4000 WebP |
 | `Facets` | 5 | 13.0 MiB | Polygonal / geometric abstract |
 | `GettyImages` | 20 | 10.0 MiB | Stock photography selections |
-| `wallpapers_pack` | 3 | 8.6 MiB | General mixed pack |
-| `Mac Internal` | 14 | 4.8 MiB | Mac-internal design language experiments |
+| `wallpapers_pack` | 2 | 1.4 MiB | General mixed pack |
+| `Mac Internal` | 13 | 3.9 MiB | Mac-internal design language experiments |
 | `Look Back` | 7 | 2.5 MiB | Vintage nostalgia |
 | `Aura Wallpaper` | 21 | 990.4 KiB | The Aura gradient system, desktop sizes |
 | `LinksPhotograph` | 1 | 160.8 KiB | Compact reference archive |
@@ -295,7 +318,7 @@ The-Wallpaper-Collection/
 
 ## Annual collections — a timeline of taste
 
-### `2018-2020 Wallpaper` · 1009.8 MiB · 601 images  
+### `2018-2020 Wallpaper` · 969.1 MiB · 580 images  
 **The foundation era**
 
 Where the standards were set. This is the **brand-and-platform** chapter, and every set now sits directly in the shelf — the filename tells you which one it came from:
@@ -311,7 +334,7 @@ Where the standards were set. This is the **brand-and-platform** chapter, and ev
 
 ---
 
-### `2021 Wallpaper` · 774.1 MiB · 318 images + 18 videos  
+### `2021 Wallpaper` · 743.6 MiB · 310 images + 18 videos  
 **The gaming renaissance**
 
 The year the repo went **loud**:
@@ -326,7 +349,7 @@ The year the repo went **loud**:
 
 ---
 
-### `2022 Wallpaper` · 274.3 MiB · 148 images  
+### `2022 Wallpaper` · 271.0 MiB · 145 images  
 **Quality over quantity**
 
 A tighter year — fewer files, higher bar. The curation philosophy shifted from “collect everything good” to **“only keep what still slaps.”**
@@ -347,14 +370,14 @@ Mixed styles reflecting how design trends collided — abstract, photo, tech, mo
 
 ---
 
-### `2025 Wallpaper` · 641.6 MiB · 207 images  
+### `2025 Wallpaper` · 626.3 MiB · 179 images  
 **The evolution year**
 
 The most **well-rounded** single-year shelf in the repo:
 
 - **Dark / Light paired 4K gradients** (`*_DM-4K` / `*_LM-4K`) — built for macOS theme switching  
 - **Massive Mac-native masters** (e.g. `20250901_Mac.jpg` tier — multi-megabyte detail)  
-- **YTECHB iPad** curation — tablet aspect ratios done right  
+- **YTECHB iPad** curation — its 25 tablet-labelled images now live in `Tablet Wallpapers`  
 - **AI art (aishot and similar)** — generative aesthetics without abandoning photography  
 - **Automotive & F1** — Ferrari, Mercedes-AMG, BMW, concept cars at **1440w+**  
 - **Unsplash 2025** — fresh professional work  
@@ -364,7 +387,7 @@ The most **well-rounded** single-year shelf in the repo:
 
 ---
 
-### `2026 Wallpaper` · 500.7 MiB · 222 images  
+### `2026 Wallpaper` · 524.3 MiB · 225 images  
 **The current flagship lane**
 
 Not a teaser folder — a **full-season drop**:
@@ -381,7 +404,7 @@ Not a teaser folder — a **full-season drop**:
 
 ## Thematic vaults — obsession, packaged
 
-### `黑猫的野望壁纸包` · 734.4 MiB · 189 images  
+### `黑猫的野望壁纸包` · 711.3 MiB · 186 images  
 **The anime cathedral**
 
 The **largest themed pack** in the entire repository. Otaku culture, illustration-forward compositions, Japanese animation aesthetics at full volume. If you want one folder that defines “collection personality,” it is this one.
@@ -395,18 +418,19 @@ Official macOS collection artwork at **6K** — mostly 6016 px wide, up to **610
 
 ---
 
-### `GTAVI_Artwork_Wallpapers` · 316.3 MiB · 146 images  
-**Vice City, in six aspect ratios**
+### `GTAVI_Artwork_Wallpapers` · 197.1 MiB · 85 images  
+**Vice City, edition by edition**
 
-Rockstar's **Grand Theft Auto VI** artwork, kept as one shelf: the key art of **Jason & Lucia** across seven scenes (`01`, `02`, `Beach`, `Lock and Load`, `Robbery`, `Rooftop`, `Motel`), the **supporting cast** (Boobie Ike, Real Dimez, Dre'Quan Priest, Raul Bautista, Cal Hampton, Brian Heder), the **Visit Leonida postcards** (Vice City, Ambrosia, Grassrivers, Leonida Keys, Port Gellhorn, Mount Kalaga), **Official Cover Art**, **The Album** cover, and the **Leonida map / cover art posters**.
+Rockstar's **Grand Theft Auto VI** artwork: the key art of **Jason & Lucia** across seven scenes (`01`, `02`, `Beach`, `Lock and Load`, `Robbery`, `Rooftop`, `Motel`), the **supporting cast** (Boobie Ike, Real Dimez, Dre'Quan Priest, Raul Bautista, Cal Hampton, Brian Heder), the **Visit Leonida postcards** (Vice City, Ambrosia, Grassrivers, Leonida Keys, Port Gellhorn, Mount Kalaga), **Official Cover Art**, **The Album** cover, and the **Leonida map / cover art posters**.
 
-- **Every scene ships in up to six cuts** — `landscape` 3840×2160, `portrait` 2160×3840, `phone` 2160×4800, `tablet` 3840×3840, `square` 2160×2160, `ultrawide` 5120×2160 — so the same artwork fits a 16:9 monitor, an iPad, a phone and a 21:9 panel.
+- **Device cuts now live with their screens:** 21 `_phone` cuts in `Phone Wallpapers`; 20 `_tablet` cuts in `Tablet Wallpapers`; 20 `_ultrawide` cuts in `Ultrawide Wallpapers`. Their original GTA VI prefix and `_phone` / `_tablet` / `_ultrawide` suffix stay intact.
+- **This shelf keeps 85 non-device files:** 27 `landscape` (3840×2160), 27 `square` (2160×2160), 27 `portrait` (20 at 2160×3840 and 7 at 1080×1920), plus 4 print posters (2 at 2805×3840 and 2 at 5775×7900).
 - **Posters are print-sized**: the map and cover art go up to **5775×7900**.
 - `*_With_Logos` variants are the same art with the GTA VI wordmark; the plain cuts are clean.
-- Everything sits directly in the folder — the set name is the filename prefix (`Jason_Lucia_Rooftop_ultrawide.jpg`), not a subfolder.
+- Everything sits directly in its top-level folder — the GTA VI set name is kept in the filename. Find the **phone** cut in `Phone Wallpapers/Jason_Lucia_Rooftop_phone.jpg` and the **ultrawide** cut in `Ultrawide Wallpapers/Jason_Lucia_Rooftop_ultrawide.jpg`.
 - Filenames are kept **exactly as the set shipped them** (including the `Jason_Lucia_…` vs `Jason_and_Lucia_…` inconsistency) so the drop stays traceable to its source.
 
-*This is the shelf to point at if you want one folder that matches your whole device lineup.*
+*Point one device lane at your screen: `Phone Wallpapers`, `Tablet Wallpapers`, or `Ultrawide Wallpapers`. All three include the matching GTA VI cuts.*
 
 ---
 
@@ -438,7 +462,7 @@ Premium **HEIC** photography of Apple Park — not wallpapers ripped from press 
 
 ---
 
-### `Phone Wallpapers` · 89.8 MiB · 173 images  
+### `Phone Wallpapers` · 133.6 MiB · 195 images  
 **The mobile lane — one folder for every portrait screen**
 
 Phone art used to be scattered through the year folders (and, until October 2026, split into `iOS/`, `Android/`, `Misc/` subfolders). Now it is one flat shelf — exactly what you want to sync or point a phone-side picker at:
@@ -446,30 +470,47 @@ Phone art used to be scattered through the year folders (and, until October 2026
 - **iPhone 12 official set** + **Teardown** wallpapers (16 stills plus 6 teardown pieces)  
 - **Android** picks from 2018–2022, plus the **Aura** mobile gradients (`0 - Aura #1 - Mobile - 1242x2688.webp`, …)  
 - **NASA Artemis II** — the 22 official mission wallpapers (1080×1920), Earth–Moon–Orion (`02-artemis-ii-*.jpg`)  
+- **GTA VI `_phone` cuts** — 21 phone editions (including A and B for `Jason_and_Lucia_02`) plus `RGSPLASH_PHONE.jpg`  
 - **Misc** — everything else phone-shaped, mixed in one place  
 
-*One folder to sync to a phone; desktop folders stay desktop-only.*
+*One folder to sync to a phone. All 195 files are portrait; desktop masters, palette variants and non-phone editions stay in their thematic shelves.*
 
 ---
 
-### `Ultrawide Wallpapers` · 486.0 MiB · 186 images  
+### `Tablet Wallpapers` · 107.2 MiB · 54 images  
+**The iPad / tablet lane — every explicitly labelled tablet edition**
+
+A tablet wallpaper usually wants a different crop, not just a smaller phone file. This shelf gathers the editions that say they are for a tablet — full-resolution files in the forms the source shipped:
+
+| Source | Tablet editions | Notes |
+|--------|----------------:|-------|
+| **GTA VI `*_tablet.jpg`** | 20 | Square 3840×3840 cuts (one at 2160×2160); filenames keep the artwork prefix |
+| **YTECHB iPad, 2025** | 25 | 2688×1792, 2912×1632, 2752×1728, plus one 2048×2048 square |
+| **Stokes iPad HEIC, 2025** | 5 | `Loop`, `Slide`, `Swish`, `Wave`, `Whirl` at 4800×3599 |
+| **Other iPad-labelled files** | 4 | `iPad+Pro+2020+Wallpaper+1+YTECHB.webp`, `iPad Pro 2020.webp`, and two 2026 iPad stock images (`.heif` and `.jpeg`) |
+
+*54 images: JPG, WebP, HEIC and HEIF. For the desktop companion files of the same collections, open the source shelf — for example `Stokes` holds the five 6K `*_Mac.heic` files; GTA VI landscape / square / portrait masters remain in `GTAVI_Artwork_Wallpapers`. Wallpapers merely shaped like a tablet are not moved without a device label.*
+
+---
+
+### `Ultrawide Wallpapers` · 535.3 MiB · 213 images  
 **21:9, 32:9 and panorama — one lane for wide screens**
 
 Every image at **2.05:1 or wider** (min 2560 px wide, 1000 px tall) lives here, as one flat album:
 
 | Aspect | Typical resolutions | Images |
 |--------|---------------------|-------:|
-| 21:9 | 3440×1440, 2560×1080, 3840×1600, 5162×2160 | 142 |
-| 32:9 | 5120×1440, 7680×2160 | 36 |
-| Panorama | ≥ 4.0, 7500×1261+ murals | 10 |
+| 21:9 | 3440×1440, 2560×1080, 3840×1600, 5162×2160, 5120×2160 | 173 |
+| 32:9 | 5120×1440, 7680×2160 | 31 |
+| Panorama | ≥ 4.0, 7500×1261+ murals | 9 |
 
 *Add this one folder to wallpaper rotation and every panel gets something; check exact dimensions in Finder's preview when you need a pixel-perfect fit.*
 
-*One deliberate exception: the **20 `GTAVI_Artwork_Wallpapers/…_ultrawide.jpg` (5120×2160)** stay with their set. A GTA VI scene is worth more as one complete group across six aspect ratios than as a lonely `ultrawide` cut in this lane — pick `Ultrawide Wallpapers` for the widest variety, or that folder when you want one artwork that fits every device you own.*
+*Includes all **20 GTA VI `*_ultrawide.jpg` cuts (5120×2160)**. Their filenames retain the artwork prefix, so the same scene is easy to find in `Phone Wallpapers` and `Tablet Wallpapers` as well.*
 
 ---
 
-### `Social Assets` · 21.2 MiB · 125 images  
+### `Social Assets` · 21.0 MiB · 124 images  
 **Avatars, banners, press kits — deliberately not wallpapers**
 
 - **The Crew 2** — the full Ubisoft press kit: Facebook covers, Twitter/Instagram/YouTube avatars, banners, key art  
@@ -480,7 +521,7 @@ Every image at **2.05:1 or wider** (min 2560 px wide, 1000 px tall) lives here, 
 
 ---
 
-### `MKBHDWallpapers` · 38.6 MiB · 26 images  
+### `MKBHDWallpapers` · 34.8 MiB · 24 images  
 **Tech aesthetic, creator-curated**
 
 Marques Brownlee–adjacent tech wallpaper culture: **8K polygon** series, **Bleeding Edge** dark tech, numbered **1622xxx** series, vibrant color-tech hybrids. Built for people who care about **industrial design on a pixel grid**.
@@ -508,11 +549,11 @@ Desktop variants of the Aura gradient family — from simple two-tone to complex
 
 ---
 
-### `Texture` · 68.0 MiB · `Stokes` · 95.8 MiB · `Facets` · 13.0 MiB  
+### `Texture` · 64.4 MiB · `Stokes` · 53.9 MiB · `Facets` · 13.0 MiB  
 **Surface, art, geometry**
 
 - **Texture** — materials: stone, fabric, metal, organic surfaces  
-- **Stokes** — expressive fine-art leaning  
+- **Stokes** — expressive fine-art leaning; the 5 desktop 6K `*_Mac.heic` files remain here, while the same five artworks' `*_iPad.heic` editions live in `Tablet Wallpapers`  
 - **Facets** — polygonal / geometric abstract  
 
 The “my wallpaper is subtle but expensive” trio.
@@ -526,14 +567,16 @@ Hand-picked **Unsplash**, professional **Getty** selections, and a compact **Lin
 
 ---
 
-### `Mac Internal` · 4.8 MiB · `Windows11-DefaultWallpaper` · 25.4 MiB  
+### `Mac Internal` · 3.9 MiB · `Windows11-DefaultWallpaper` · 25.4 MiB · `WindowsWallpaper` · 1.9 MiB  
 **OS-native energy**
 
 Mac-internal design language experiments and **official Windows 11** default variants — Theme A–D, 4K, Spotlight, touch-keyboard assets — for purists who want **platform-authentic** backgrounds. The Windows `Desktop.ini` theme metadata was dropped when the theme folders were flattened; the images themselves are all still here.
 
+**`WindowsWallpaper`** is the **WP12** set: **10** Windows-flavoured ribbons at **4000×4000** — **dark / light × 5 accents** (monochrome, blue, green, orange, purple), delivered as **WebP q92**. A flat single-level shelf like every other one.
+
 ---
 
-### `Look Back` · 2.5 MiB · `wallpapers_pack` · 8.6 MiB  
+### `Look Back` · 2.5 MiB · `wallpapers_pack` · 1.4 MiB  
 **Retro & misc**
 
 Vintage nostalgia (`Look Back`) plus a general mixed **`wallpapers_pack`** for surprises.
@@ -564,9 +607,9 @@ Start with **`2025 Wallpaper`** and **`2026 Wallpaper`**, then **`MKBHDWallpaper
 
 ### Ultrawide (21:9 / 32:9)
 
-**`Ultrawide Wallpapers`** — 186 images, one album, all ≥ 2.05:1. No more hunting `3440x1440` across nine year folders.
+**`Ultrawide Wallpapers`** — 213 images, one album, all ≥ 2.05:1. Includes the 20 GTA VI `_ultrawide` cuts; no more hunting `3440x1440` across nine year folders.
 
-**`GTAVI_Artwork_Wallpapers`** also carries **20 ultrawide cuts (5120×2160)** — the only wide-screen images deliberately left outside this lane, because they pair with phone / tablet / square versions of the same scene.
+The **20 GTA VI ultrawide cuts (5120×2160)** are now in `Ultrawide Wallpapers`; their matching phone and tablet cuts are one folder up in `Phone Wallpapers` and `Tablet Wallpapers`.
 
 ### Automotive / design
 
@@ -578,15 +621,15 @@ Everything scales down fine. Prioritize **`Texture`**, **`Stokes`**, **`2022–2
 
 ### iPad
 
-**`2025 Wallpaper`** — YTECHB / iPad-optimized aspect ratios.
+**`Tablet Wallpapers`** — 25 YTECHB iPad files, 20 GTA VI `_tablet` cuts and all other explicitly iPad / tablet-labelled editions. Desktop originals such as the Stokes `*_Mac.heic` set stay in their thematic shelves.
 
 ### iPhone
 
-**`Phone Wallpapers`** — iPhone 12 official stills, Teardown, and Artemis II; the Live set is 18 MOV files in `2021 Wallpaper`.
+**`Phone Wallpapers`** — 195 portrait images: iPhone 12 official stills, Teardown, Artemis II, Aura mobile gradients, 21 GTA VI `_phone` cuts and `RGSPLASH_PHONE.jpg`; the Live set is 18 MOV files in `2021 Wallpaper`.
 
 ### Android
 
-**`Phone Wallpapers`** — 16:9 and 18:9 assets abound, plus the Aura mobile gradients.
+**`Phone Wallpapers`** — 16:9 and 18:9 assets abound, plus Aura mobile gradients and the 21 GTA VI `_phone` cuts (`RGSPLASH_PHONE.jpg` is also here).
 
 ### WallpaperEngine (dynamic)
 
@@ -643,6 +686,7 @@ Found a rights issue? Open a GitHub Issue — takedown-friendly.
 4. **Resolution honesty** — keep native high-res; avoid upscaled mush  
 5. **Annual closure** — each year gets its lane; active work lives in the current year folder  
 6. **Special drops earn a folder, not a subfolder** — NASA Artemis II fits inside `Phone Wallpapers` as a filename prefix, not a nested directory  
+7. **Device cuts live by screen** — when a set arrives with explicit `_phone`, `_tablet` / `iPad`, or `_ultrawide` editions, file those in `Phone Wallpapers`, `Tablet Wallpapers`, and `Ultrawide Wallpapers`; keep the desktop and unlabeled companion editions in the thematic shelf. Keep shipped filenames intact so the artwork stays traceable across lanes.  
 
 ---
 
@@ -650,6 +694,9 @@ Found a rights issue? Open a GitHub Issue — takedown-friendly.
 
 | When | What changed |
 |------|----------------|
+| **Dec 24, 2026** | **Device lanes: 96 files / 193.6 MiB moved by screen; no file lost or renamed.** New `Tablet Wallpapers` (54 / 107.2 MiB). `Phone Wallpapers` now 195 / 133.6 MiB (+22); `Ultrawide Wallpapers` now 213 / 535.3 MiB (+20, including all GTA VI `_ultrawide` cuts). GTA VI keeps 85 non-device originals. Desktop/neutral cuts, palettes and mirrors stay. **31 flat shelves / 2,770 images / 18 videos / 6.02 GiB** |
+| **Dec 24, 2026** | **Housekeeping + new shelf `WindowsWallpaper`.** 10 Windows WP12 variants (dark/light × 5 accents, 4000×4000 PNG, alpha fully opaque) → **WebP q92**, **77.8 → 1.9 MiB** (PSNR 44.6–54.2 dB), flattened into a new 30th shelf. Counted the 8 new `2026 Wallpaper` and 7 new `Ultrawide Wallpapers` images already in their lanes, removed the stray root `.DS_Store`. Repo now **30 folders / 2,814 images / 18 videos / ~6.1 GiB**, zero subfolders, zero PNG, zero byte-identical duplicates |
+| **Dec 24, 2026** | **Verified dedupe: 44 files / 110.9 MiB removed; every removed duplicate's artwork remains.** 6 decoded-pixel-identical groups; duplicate or lower-detail encodings, 10 low-res TC2 covers plus 1 banner, and 7 old Apple 6K copies (official masters stay). Mirrors, palettes and device-size sets retained. **30 folders / 2,770 images / 18 videos / 6.02 GiB**, still flat and PNG-free |
 | **Nov 20, 2026** | **De-duplicated: 50 files / 83.7 MiB removed, none unique.** 30 Windows 11 copies from `2021 Wallpaper` (the themed shelf keeps the full set), 3 duplicate macOS 6K files, 9 other cross-shelf duplicates, 6 stray `_副本` / `copy` / `(2)` files. Also converted the last 5 PNGs to WebP q92 (26.8 → 2.1 MiB, PSNR 41.9–50 dB). Repo now **29 folders / 2,789 images / 18 videos / ~6.1 GiB**, still one level, zero subfolders |
 | **Nov 20, 2026** | **New shelf:** `GTAVI_Artwork_Wallpapers` — **146** GTA VI artworks (19 sets × six format cuts, 6 logo variants, album art, 4 posters up to 5775×7900) added and flattened on arrival. Repo now **29 folders / 2,839 images / 18 videos / ~6.2 GiB**, still one level, zero subfolders |
 | **Oct 28, 2026** | **Flat layout.** All 28 shelves reduced to one level: **804 files** moved up, **78** empty subfolders removed, **7** byte-identical duplicates collapsed (Oct-2018/Surface set). `macOS-Collections` documented. Repo now **28 folders / 2,688 images / 18 videos / ~5.9 GiB**, ready for *System Settings → Wallpaper → Add Folder…* |
@@ -702,12 +749,12 @@ Photographers, designers, and fellow curators — welcome.
 
 | Trophy | Holder |
 |--------|--------|
-| Largest theme | `黑猫的野望壁纸包` (734.4 MiB, 189 images) |
-| Most versatile year | `2025 Wallpaper` (209 images, DM/LM pairs, Mac masters, F1) |
-| Current growth engine | `2026 Wallpaper` (222 images, 500.7 MiB) |
+| Largest theme | `黑猫的野望壁纸包` (711.3 MiB, 186 images) |
+| Most versatile year | `2025 Wallpaper` (179 images, DM/LM pairs, Mac masters, F1) |
+| Current growth engine | `2026 Wallpaper` (225 images, 524.3 MiB) |
 | Newest automotive drop | `BugattiDestrier` (33 Bugatti wallpapers) |
-| Newest game-theme drop | `GTAVI_Artwork_Wallpapers` (146 GTA VI artworks) |
-| Best one-folder-fits-every-screen | `GTAVI_Artwork_Wallpapers` (same art in 6 aspect ratios) |
+| Newest game-theme drop | `GTAVI_Artwork_Wallpapers` (85 GTA VI masters) · device cuts in the three device lanes |
+| Best device-screen lanes | `Phone Wallpapers` · `Tablet Wallpapers` · `Ultrawide Wallpapers` (one folder per screen family) |
 | Most “premium device” | `Apple Park` (9× HEIC architectural) |
 | Highest native resolution | `macOS-Collections` (6K, up to 6106×4512) |
 | Most “wow, that is real space” | `Phone Wallpapers` (22 Artemis II mission wallpapers) |
@@ -715,7 +762,7 @@ Photographers, designers, and fellow curators — welcome.
 
 ---
 
-**Last updated:** November 20, 2026 · **Version:** v12.1 GTA VI Edition · **Release:** v5.0.0
+**Last updated:** December 24, 2026 · **Version:** v12.4 Device Lanes Edition · **Release:** v5.0.0
 
 **Discoverability tags:** `wallpaper` `wallpapers` `4k-wallpaper` `ultrawide` `macos` `unsplash` `cyberpunk` `anime-wallpaper` `nasa` `curated` `desktop-background`
 
@@ -734,7 +781,7 @@ Photographers, designers, and fellow curators — welcome.
 
 ### 你的桌面，值得比「搜索结果第一张」更好
 
-大多数壁纸仓库只是随机下载的堆叠——文件名混乱、分辨率重复、没有脉络。**The Wallpaper Collection** 恰恰相反：自 **2018** 年起持续维护的**个人壁纸博物馆**，按**年份**与**主题**编排成 **29 个顶层文件夹**，每个文件夹只做一件事——被你直接选中：**一级目录，图片全部平铺在里面**。
+大多数壁纸仓库只是随机下载的堆叠——文件名混乱、分辨率重复、没有脉络。**The Wallpaper Collection** 恰恰相反：自 **2018** 年起持续维护的**个人壁纸博物馆**，按**年份**与**主题**编排成 **31 个顶层文件夹**，每个文件夹只做一件事——被你直接选中：**一级目录，图片全部平铺在里面**。
 
 克隆一次。按心情、设备或年代浏览。不必每周再在 Unsplash 里翻同一批标签。
 
@@ -748,7 +795,7 @@ Photographers, designers, and fellow curators — welcome.
 |------|------|
 | **收藏** | [**Star**](https://github.com/MilesCorporate/The-Wallpaper-Collection/stargazers) — 关注更新，提高仓库曝光 |
 | **拥有副本** | [**Fork**](https://github.com/MilesCorporate/The-Wallpaper-Collection/fork) — 完整备份到你自己的 GitHub |
-| **本地使用** | 克隆（媒体文件约 6.1 GiB，历史已含在克隆体积内） |
+| **本地使用** | 克隆（媒体文件约 6.0 GiB，历史已含在克隆体积内） |
 | **macOS 使用** | 系统设置 → 墙纸 → 添加文件夹… → 任选一个顶层文件夹 |
 
 ```bash
@@ -766,20 +813,21 @@ macOS 的墙纸面板只读取**你选中的那一层文件夹**，不会递归�
 
 ```
 The-Wallpaper-Collection/
-├── 2018-2020 Wallpaper/   ← 603 张，直接平铺
-├── 2021 Wallpaper/        ← 318 张图片 + 18 个视频
-├── 2022 Wallpaper/        ← 151 张
-├── GTAVI_Artwork_Wallpapers/  ← 146 张
+├── 2018-2020 Wallpaper/   ← 580 张，直接平铺
+├── 2021 Wallpaper/        ← 310 张图片 + 18 个视频
+├── 2022 Wallpaper/        ← 145 张
+├── GTAVI_Artwork_Wallpapers/  ← 85 张
 ├── …                      ← 其余同理
-├── Ultrawide Wallpapers/  ← 186 张
-├── Phone Wallpapers/      ← 173 张
+├── Ultrawide Wallpapers/  ← 213 张
+├── Phone Wallpapers/      ← 195 张
+├── Tablet Wallpapers/     ← 54 张
 └── README.md
 ```
 
 **规则：`文件夹/` 里只有图片，永远不再套文件夹。**
 
-- **29 个顶层文件夹，一级到底，没有例外。**
-- **每个文件夹都是一个可直接使用的壁纸相册**——22 张或 603 张都行，macOS 认的就是这个单元。
+- **31 个顶层文件夹，一级到底，没有例外。**
+- **每个文件夹都是一个可直接使用的壁纸相册**——1 张或 580 张都行，macOS 认的就是这个单元。
 - **命令行也变简单了：** 不需要 `**` 通配和 `-maxdepth`，`ls "Ultrawide Wallpapers"` 就是全部。
 
 **在 macOS 上 20 秒接入：**
@@ -788,7 +836,7 @@ The-Wallpaper-Collection/
 2. 选一个文件夹，例如 `~/Pictures/The-Wallpaper-Collection/2026 Wallpaper`
 3. 完成——该文件夹里的每张图都会进入轮换，不会因为藏在子目录里被跳过。
 
-想一次性把整个博物馆加进来？添加仓库根目录即可，macOS 会把 29 个顶层文件夹分别作为相册列出，每一个都已经是扁平的。
+想一次性把整个博物馆加进来？添加仓库根目录即可，macOS 会把 31 个顶层文件夹分别作为相册列出，每一个都已经是扁平的。
 
 *Windows 的「幻灯片放映 → 浏览」、GNOME / KDE 的幻灯片插件、Wallpaper Engine 的文件夹监控，同样都只读一层——所以这样的结构在哪都好用。*
 
@@ -807,14 +855,14 @@ The-Wallpaper-Collection/
 
 ---
 
-### 入门精选包（不用一次翻完 29 个文件夹）
+### 入门精选包（不用一次翻完 31 个文件夹）
 
 | 套装 | 先看这些 | 适合 |
 |------|----------|------|
 | **新机装机** | `2026 Wallpaper` → `2025 Wallpaper` → `macOS-Collections` → `Apple Park` | 4K/5K/6K、Mac 或 Windows |
 | **超宽 / 赛车** | `Ultrawide Wallpapers` → `2026 Wallpaper`（F1、豪车） | 21:9 / 32:9 |
 | **氛围 / 同人** | `黑猫的野望壁纸包` · `2021 Wallpaper`（赛博朋克） · `Phone Wallpapers`（Artemis II） | 动漫、赛博朋克、NASA |
-| **游戏美术 · 全设备** | `GTAVI_Artwork_Wallpapers`（一个文件夹，六种比例，手机/平板/超宽都有） | GTA VI、罪恶都市、多设备通吃 |
+| **全设备** | `Phone Wallpapers` · `Tablet Wallpapers` · `Ultrawide Wallpapers` | 一个屏幕家族一个文件夹；含对应的 GTA VI 设备版 |
 | **豪车 / 工业设计** | `BugattiDestrier` · `2026 Wallpaper`（搜 F1、Audi、Mercedes-AMG） | 超跑、赛车、汽车设计 |
 
 ---
@@ -822,7 +870,7 @@ The-Wallpaper-Collection/
 ### 为什么值得 Star / Fork
 
 - **Star**：免费书签、接收更新、帮项目在 GitHub 上被更多人看见 → [**点此 Star**](https://github.com/MilesCorporate/The-Wallpaper-Collection/stargazers)  
-- **Fork**：约 6.1 GiB 媒体文件 / 2,789 张图片与 18 个视频落到你的账号；Git 历史会增加容量，可删减定制并 PR 贡献壁纸 → [**点此 Fork**](https://github.com/MilesCorporate/The-Wallpaper-Collection/fork)
+- **Fork**：约 6.0 GiB 媒体文件 / 2,770 张图片与 18 个视频落到你的账号；Git 历史会增加容量，可删减定制并 PR 贡献壁纸 → [**点此 Fork**](https://github.com/MilesCorporate/The-Wallpaper-Collection/fork)
 
 分享链接：`https://github.com/MilesCorporate/The-Wallpaper-Collection`
 
@@ -832,12 +880,12 @@ The-Wallpaper-Collection/
 
 | 你得到什么 | 意义 |
 |------------|------|
-| **策展，而非爬虫** | 29 个顶层文件夹各有存在理由——年度档案、品牌专题或风格专线 |
+| **策展，而非爬虫** | 31 个顶层文件夹各有存在理由——年度档案、品牌专题或风格专线 |
 | **扁平，而非套娃** | 只有一级目录，macOS 墙纸面板、Windows 幻灯片和任何文件选择器都能直接看到图片 |
 | **分辨率到位** | 从 1080p 经典到 **4K / 5K / 6K / 8K** 与 **超宽屏（3440×1440+）**，含 F1、豪车与 Mac 级大图 |
-| **设备友好** | iPad（YTECHB）、iPhone 12 官方、超宽合集、深浅色**配对** macOS 渐变 |
-| **文化与工艺** | 赛博朋克公司阵营、动漫大作（**190** 张）、Apple Park **HEIC** 园区、**Artemis II** 绕月视角与 **Bugatti** 专题 |
-| **仍在生长** | 仅 **2026** 文件夹就达 **500.7 MiB / 222 张**——活跃更新线，不是过时快照 |
+| **设备友好** | `Phone Wallpapers`（195）、`Tablet Wallpapers`（54）、`Ultrawide Wallpapers`（213）按屏幕家族收好设备版 |
+| **文化与工艺** | 赛博朋克公司阵营、动漫大作（**186** 张）、Apple Park **HEIC** 园区、**Artemis II** 绕月视角与 **Bugatti** 专题 |
+| **仍在生长** | 仅 **2026** 文件夹就达 **524.3 MiB / 225 张**——活跃更新线，不是过时快照 |
 
 ---
 
@@ -846,17 +894,18 @@ The-Wallpaper-Collection/
 | 指标 | 数值 |
 |------|------|
 | **时间跨度** | 2018 → 2026 |
-| **顶层分类** | **29** 个文件夹 |
+| **顶层分类** | **31** 个文件夹 |
 | **目录深度** | **1 级**——没有子文件夹 |
-| **工作区媒体容量** | **约 6.1 GiB**（图片与视频） |
-| **图片数量** | **2,789** 张（JPG / WebP / HEIC / HEIF — PNG 已转 WebP） |
+| **工作区媒体容量** | **约 6.0 GiB**（图片与视频） |
+| **图片数量** | **2,770** 张（JPG / WebP / HEIC / HEIF — PNG 已转 WebP） |
 | **视频数量** | **18** 个（MOV，iPhone 12 Live，位于 `2021 Wallpaper`） |
 | **分辨率** | 1080p 至 **8K** |
-| **最大主题包** | `黑猫的野望壁纸包` — **734.4 MiB**，**189** 张 |
-| **最新主力** | `2026 Wallpaper` — **500.7 MiB**，**222** 张 |
+| **最大主题包** | `黑猫的野望壁纸包` — **711.3 MiB**，**186** 张 |
+| **最新主力** | `2026 Wallpaper` — **524.3 MiB**，**225** 张 |
+| **最新文件夹** | `Tablet Wallpapers` — **54** 张 iPad / 平板专属壁纸（107.2 MiB） |
 | **全新专题** | `BugattiDestrier` — **33** 张 BUGATTI Solitaire Destrier 壁纸 |
-| **最新游戏专题** | `GTAVI_Artwork_Wallpapers` — **146** 张 GTA VI 官方美术：19 组 × 6 版式 + 6 组带标版 + 专辑封面 + 4 张海报 |
-| **一个文件夹通吃全设备** | `GTAVI_Artwork_Wallpapers` — 同一张画，六种比例 |
+| **最新游戏专题** | `GTAVI_Artwork_Wallpapers` — **85** 张 GTA VI 桌面母版、竖版、方形与印刷海报；设备版见三个设备夹 |
+| **按屏幕找壁纸** | `Phone Wallpapers`、`Tablet Wallpapers`、`Ultrawide Wallpapers` — 三个设备夹，一个屏幕家族一个入口 |
 
 ---
 
@@ -880,7 +929,8 @@ The-Wallpaper-Collection/
 ├── 📅 年度系列（2018–2026）  ← 时间轴：每年流行什么
 ├── 🎨 主题典藏               ← 单点深挖：品牌、游戏、材质、NASA、汽车设计
 ├── 🖥️ Ultrawide Wallpapers   ← 21:9 / 32:9 / 全景
-├── 📱 Phone Wallpapers       ← 所有竖屏手机壁纸
+├── 📱 Phone Wallpapers       ← 手机竖屏壁纸
+├── 🖊️ Tablet Wallpapers      ← iPad / 平板壁纸
 ├── 📣 Social Assets          ← 头像、社交横幅、品牌物料
 └── README.md
 ```
@@ -889,36 +939,38 @@ The-Wallpaper-Collection/
 
 ---
 
-### 29 个文件夹一览
+### 31 个文件夹一览
 
 | 文件夹 | 图片 | 体积 | 一句话 |
 |--------|-----:|-----:|--------|
-| `2018-2020 Wallpaper` | 601 | 1009.8 MiB | 奠基时代：Fluent、Surface、ROG、MSI、Windows |
-| `2021 Wallpaper` | 318 + 18 视频 | 774.1 MiB | 游戏复兴：赛博朋克阵营、iPhone 12 Live |
-| `2022 Wallpaper` | 148 | 274.3 MiB | 重质不重量 |
+| `2018-2020 Wallpaper` | 580 | 969.1 MiB | 奠基时代：Fluent、Surface、ROG、MSI、Windows |
+| `2021 Wallpaper` | 310 + 18 视频 | 743.6 MiB | 游戏复兴：赛博朋克阵营、iPhone 12 Live |
+| `2022 Wallpaper` | 145 | 271.0 MiB | 重质不重量 |
 | `2023 Wallpaper` | 104 | 226.9 MiB | 现代简约 |
 | `2024 Wallpaper` | 89 | 225.4 MiB | 多元融合 |
-| `2025 Wallpaper` | 207 | 641.6 MiB | 进化之年，最全能 |
-| `2026 Wallpaper` | 222 | 500.7 MiB | 当前旗舰 |
-| `Ultrawide Wallpapers` | 186 | 486.0 MiB | 21:9 / 32:9 / 全景，一张专辑 |
-| `Phone Wallpapers` | 173 | 89.8 MiB | iOS / Android / Artemis II / 杂项竖屏 |
-| `Social Assets` | 125 | 21.2 MiB | 头像、横幅、The Crew 2 物料 |
-| `黑猫的野望壁纸包` | 189 | 734.4 MiB | 动漫主场，全库最大 |
+| `2025 Wallpaper` | 179 | 626.3 MiB | 进化之年，最全能 |
+| `2026 Wallpaper` | 225 | 524.3 MiB | 当前旗舰 |
+| `Ultrawide Wallpapers` | 213 | 535.3 MiB | 21:9 / 32:9 / 全景，一张专辑 |
+| `Phone Wallpapers` | 195 | 133.6 MiB | iPhone / Android / Artemis II / GTA VI 手机版 — 均为竖屏 |
+| `Tablet Wallpapers` | 54 | 107.2 MiB | iPad / 平板专属 — GTA VI 20、YTECHB 25、Stokes 5、iPad 原图 4 |
+| `Social Assets` | 124 | 21.0 MiB | 头像、横幅、The Crew 2 物料 |
+| `黑猫的野望壁纸包` | 186 | 711.3 MiB | 动漫主场，全库最大 |
 | `macOS-Collections` | 16 | 209.1 MiB | 苹果 6K 收藏图（最高 6106×4512） |
-| `GTAVI_Artwork_Wallpapers` | 146 | 316.3 MiB | 《GTA VI》官方美术 — 19 组 × 6 种版式 + 海报 |
+| `GTAVI_Artwork_Wallpapers` | 85 | 197.1 MiB | GTA VI 桌面/竖版/方形与海报原件；设备版在 3 个设备夹 |
 | `BugattiDestrier` | 33 | 141.4 MiB | BUGATTI 超跑专题 |
 | `Apple Park` | 9 | 129.3 MiB | 苹果园区 HEIC 建筑摄影 |
-| `Stokes` | 10 | 95.8 MiB | 艺术感插画 |
+| `Stokes` | 5 | 53.9 MiB | 艺术感插画 |
 | `Unsplash` | 20 | 77.4 MiB | 专业摄影 |
 | `CyberPunk Wallpaper` | 29 | 70.3 MiB | 霓虹反乌托邦补充 |
-| `Texture` | 11 | 68.0 MiB | 材质 |
-| `MKBHDWallpapers` | 26 | 38.6 MiB | 科技美学、8K 多边形 |
+| `Texture` | 10 | 64.4 MiB | 材质 |
+| `MKBHDWallpapers` | 24 | 34.8 MiB | 科技美学、8K 多边形 |
 | `CrystalWallpapers` | 22 | 32.1 MiB | 水晶 / 折射 |
 | `Windows11-DefaultWallpaper` | 34 | 25.4 MiB | Windows 11 官方主题 A–D / 4K |
+| `WindowsWallpaper` | 10 | 1.9 MiB | WP12 — 深/浅 × 5 配色，4000×4000 WebP |
 | `Facets` | 5 | 13.0 MiB | 多边形 / 几何抽象 |
 | `GettyImages` | 20 | 10.0 MiB | Getty 精选 |
-| `wallpapers_pack` | 3 | 8.6 MiB | 杂选 |
-| `Mac Internal` | 14 | 4.8 MiB | Mac 内部设计语言 |
+| `wallpapers_pack` | 2 | 1.4 MiB | 杂选 |
+| `Mac Internal` | 13 | 3.9 MiB | Mac 内部设计语言 |
 | `Look Back` | 7 | 2.5 MiB | 复古 |
 | `Aura Wallpaper` | 21 | 990.4 KiB | Aura 渐变体系（桌面尺寸） |
 | `LinksPhotograph` | 1 | 160.8 KiB | 摄影参考存档 |
@@ -927,13 +979,13 @@ The-Wallpaper-Collection/
 
 ### 年度系列 — 品味时间线
 
-- **`2018-2020 Wallpaper` · 1009.8 MiB · 601 张** — 奠基时代：Fluent Design、Surface、MSI、ROG、Windows 官方、2018 活动合集。套装已全部平铺，靠文件名区分（`Surface Laptop 2 - Cobalt.jpg`、`ROG_wallpaper_…`）。
-- **`2021 Wallpaper` · 774.1 MiB · 318 张 + 18 个视频** — 游戏复兴：赛博朋克**荒坂 / 康陶 / 军用科技 / 创伤小组**、Hello、Holiday、Yosemite，以及 iPhone 12 Live（18 个 MOV）。
-- **`2022 Wallpaper` · 274.3 MiB · 148 张** — 重质不重量，筛选更严。
+- **`2018-2020 Wallpaper` · 969.1 MiB · 580 张** — 奠基时代：Fluent Design、Surface、MSI、ROG、Windows 官方、2018 活动合集。套装已全部平铺，靠文件名区分（`Surface Laptop 2 - Cobalt.jpg`、`ROG_wallpaper_…`）。
+- **`2021 Wallpaper` · 743.6 MiB · 310 张 + 18 个视频** — 游戏复兴：赛博朋克**荒坂 / 康陶 / 军用科技 / 创伤小组**、Hello、Holiday、Yosemite，以及 iPhone 12 Live（18 个 MOV）。
+- **`2022 Wallpaper` · 271.0 MiB · 145 张** — 重质不重量，筛选更严。
 - **`2023 Wallpaper` · 226.9 MiB · 104 张** — 现代简约，适合专注办公。
 - **`2024 Wallpaper` · 225.4 MiB · 89 张** — 多元融合，通向 AI 与超宽屏时代。
-- **`2025 Wallpaper` · 641.6 MiB · 207 张** — 进化之年：深浅色 4K 配对渐变、Mac 原生大图、YTECHB iPad、AI 艺术、F1/豪车。**换新机首选。**
-- **`2026 Wallpaper` · 500.7 MiB · 222 张** — 当前旗舰：Unsplash 2026、自然与野生动物、F1/奔驰/奥迪宽屏、macOS 经典与新渐变。**本月只同步这一个文件夹也值。**
+- **`2025 Wallpaper` · 626.3 MiB · 179 张** — 进化之年：深浅色 4K 配对渐变、Mac 原生大图、AI 艺术、F1/豪车（YTECHB iPad 已归入 `Tablet Wallpapers`）。**换新机首选。**
+- **`2026 Wallpaper` · 524.3 MiB · 225 张** — 当前旗舰：Unsplash 2026、自然与野生动物、F1/奔驰/奥迪宽屏、macOS 经典与新渐变。**本月只同步这一个文件夹也值。**
 
 ---
 
@@ -941,22 +993,23 @@ The-Wallpaper-Collection/
 
 | 文件夹 | 容量 | 卖点 |
 |--------|------|------|
-| `黑猫的野望壁纸包` | 734.4 MiB · 189 张 | 全库最大 — 动漫/宅文化主场 |
+| `黑猫的野望壁纸包` | 711.3 MiB · 186 张 | 全库最大 — 动漫/宅文化主场 |
 | `macOS-Collections` | 209.1 MiB · 16 张 | 苹果官方 6K 收藏图，最高 6106×4512 |
-| `GTAVI_Artwork_Wallpapers` | 316.3 MiB · 146 张 | 《GTA VI》官方美术 — 19 组角色/场景 × 6 种版式，含明信片与海报 |
+| `GTAVI_Artwork_Wallpapers` | 197.1 MiB · 85 张 | 《GTA VI》官方桌面母版、竖版、方形与海报；设备版在三个设备夹 |
 | `BugattiDestrier` | 141.4 MiB · 33 张 | BUGATTI Solitaire Destrier 超跑视觉 |
 | `Apple Park` | 129.3 MiB · 9 张 HEIC | 苹果园区建筑摄影，Retina 绝配 |
-| `Phone Wallpapers` | 89.8 MiB · 173 张 | 手机竖屏专线 — iPhone 12、Android、Artemis II、杂项 |
-| `Ultrawide Wallpapers` | 486.0 MiB · 186 张 | 21:9 / 32:9 / 全景，全部 ≥ 2.05:1（`GTAVI` 的 20 张超宽图随套装保留，是唯一例外） |
-| `Social Assets` | 21.2 MiB · 125 张 | 头像、社交横幅、育碧 The Crew 2 物料 |
-| `MKBHDWallpapers` | 38.6 MiB · 26 张 | 科技美学、8K 多边形、Bleeding Edge |
+| `Phone Wallpapers` | 133.6 MiB · 195 张 | 手机竖屏专线 — iPhone 12、Android、Artemis II、GTA VI `_phone` 等 |
+| `Tablet Wallpapers` | 107.2 MiB · 54 张 | iPad / 平板专属 — GTA VI `_tablet`、YTECHB、Stokes iPad HEIC 等 |
+| `Ultrawide Wallpapers` | 535.3 MiB · 213 张 | 21:9 / 32:9 / 全景，全部 ≥ 2.05:1；已含 GTA VI 的 20 张 `_ultrawide` 版 |
+| `Social Assets` | 21.0 MiB · 124 张 | 头像、社交横幅、育碧 The Crew 2 物料 |
+| `MKBHDWallpapers` | 34.8 MiB · 24 张 | 科技美学、8K 多边形、Bleeding Edge |
 | `CrystalWallpapers` | 32.1 MiB · 22 张 | 水晶/折射合集 |
 | `CyberPunk Wallpaper` | 70.3 MiB · 29 张 | 霓虹反乌托邦独立补充 |
 | `Aura Wallpaper` | 990.4 KiB · 21 张 | Aura 渐变体系（桌面尺寸） |
-| `Texture` / `Stokes` / `Facets` | 68.0 / 95.8 / 13.0 MiB | 材质 · 艺术 · 几何 |
+| `Texture` / `Stokes` / `Facets` | 64.4 / 53.9 / 13.0 MiB | 材质 · 艺术 · 几何 |
 | `Unsplash` / `GettyImages` / `LinksPhotograph` | 77.4 / 10.0 MiB / 160.8 KiB | 专业摄影通道 |
-| `Mac Internal` / `Windows11-DefaultWallpaper` | 4.8 / 25.4 MiB | 平台原生气质 |
-| `Look Back` / `wallpapers_pack` | 2.5 / 8.6 MiB | 复古与杂选 |
+| `Mac Internal` / `Windows11-DefaultWallpaper` / `WindowsWallpaper` | 3.9 / 25.4 / 1.9 MiB | 平台原生气质 |
+| `Look Back` / `wallpapers_pack` | 2.5 / 1.4 MiB | 复古与杂选 |
 
 ---
 
@@ -965,10 +1018,10 @@ The-Wallpaper-Collection/
 | 设备 | 推荐入口 |
 |------|----------|
 | **4K / 5K / 6K** | `2025` + `2026` → `MKBHD` → `macOS-Collections` → `Apple Park` |
-| **超宽屏** | `Ultrawide Wallpapers`（186 张，一张专辑） |
+| **超宽屏** | `Ultrawide Wallpapers`（213 张，一张专辑；含 20 张 GTA VI `_ultrawide`） |
 | **1080p** | `Texture`、`Stokes`、`2022–2023` |
-| **iPad** | `2025 Wallpaper`（YTECHB）、`Phone Wallpapers` 竖屏图、`GTAVI_Artwork_Wallpapers` 的 `tablet` 版 |
-| **iPhone** | `Phone Wallpapers`；Live 动态壁纸见 `2021 Wallpaper`（18 个 MOV） |
+| **iPad / 平板** | `Tablet Wallpapers`（54 张：20 GTA VI `_tablet`、25 YTECHB iPad、5 Stokes `_iPad`、4 iPad 原图） |
+| **iPhone / 手机** | `Phone Wallpapers`（195 张，含 21 张 GTA VI `_phone`）；Live 动态壁纸见 `2021 Wallpaper`（18 个 MOV） |
 | **WallpaperEngine** | Steam 安装；动态壁纸建议独显 |
 
 **HEIC / HEIF（Windows）：** 安装 HEIF 扩展，或用 ImageMagick / GIMP / 在线工具转换。
@@ -1003,6 +1056,9 @@ The-Wallpaper-Collection/
 
 | 时间 | 变更 |
 |------|------|
+| **2026 年 12 月 24 日** | **按设备归位：迁移 96 个文件 / 193.6 MiB，文件内容、文件名均未改变。** 新增 `Tablet Wallpapers`（54 张 / 107.2 MiB）；`Phone Wallpapers` 现 195 张 / 133.6 MiB（+22）；`Ultrawide Wallpapers` 现 213 张 / 535.3 MiB（+20，已含全部 GTA VI `_ultrawide` 版）；GTA VI 原架保留 85 张非设备版。桌面/中性版式、配色与镜像仍留原架。**31 个扁平文件夹 / 2,770 张 / 18 个视频 / 6.02 GiB** |
+| **2026 年 12 月 24 日** | **大扫除 + 新夹 `WindowsWallpaper`。** 10 张 Windows WP12 变体（深/浅 × 5 配色，4000×4000 PNG，alpha 全不透明）转 **WebP q92**，**77.8 → 1.9 MiB**（PSNR 44.6–54.2 dB），平铺成第 30 个顶层文件夹。补记已在正确分区的 8 张新 `2026 Wallpaper` 与 7 张新 `Ultrawide Wallpapers`，删掉根目录残留的 `.DS_Store`。现为 **30 个文件夹 / 2,814 张图片 / 18 个视频 / 约 6.1 GiB**，零子文件夹、零 PNG、零逐字节重复 |
+| **2026 年 12 月 24 日** | **去重：44 个文件 / 110.9 MiB，未丢失独有画面。** 6 组解码像素相同；旧年份低质量重复导出、10 张 The Crew 2 低清横幅和 1 张重复社交横幅、7 张旧年份 macOS 6K 副本（官方母版保留）已清理。镜像、配色与设备多尺寸套装不变。**30 个文件夹 / 2,770 张 / 18 个视频 / 6.02 GiB**，仍扁平、零 PNG |
 | **2026 年 11 月 20 日** | **去重清理：删除 50 个文件 / 83.7 MiB，没有丢失任何独有图片。** 其中 `2021 Wallpaper` 里 30 张与 `Windows11-DefaultWallpaper` 重复的副本（主题夹保留完整套装）、3 个 macOS 6K 重复文件、9 个其余跨夹重复、6 个 `_副本` / `copy` / `(2)` 残留文件。同时把最后 5 个 PNG 转成 WebP q92（26.8 → 2.1 MiB，PSNR 41.9–50 dB）。现为 **29 个文件夹 / 2,789 张 / 18 个视频 / ~6.1 GiB**，仍然只有一级、零子文件夹 |
 | **2026 年 11 月 20 日** | **新增专题。** `GTAVI_Artwork_Wallpapers` — **146** 张 GTA VI 官方美术（19 组 × 6 种版式、6 组带标版、专辑封面与 4 张 5775×7900 海报），入库即拍平。现为 **29 个文件夹 / 2,839 张 / 18 个视频 / ~6.2 GiB**，仍然只有一级、零子文件夹 |
 | **2026 年 10 月 28 日** | **扁平化改版。** 28 个文件夹全部收成一级：**804 个文件**上移、**78 个**子目录删除、**7 张**逐字节重复图合并（2018 活动合集 / Surface 合集）；补充 `macOS-Collections` 说明。现为 **28 个文件夹 / 2,688 张 / 18 个视频 / ~5.9 GiB**，可直接在「系统设置 → 墙纸 → 添加文件夹…」里使用 |
@@ -1053,13 +1109,13 @@ The-Wallpaper-Collection/
 
 ---
 
-**最后更新：** 2026 年 11 月 20 日 · **版本：** v12.1 GTA VI Edition · **Release：** v5.0.0
+**最后更新：** 2026 年 12 月 24 日 · **版本：** v12.4 Device Lanes Edition · **Release：** v5.0.0
 
 <p align="center">
   <strong>⭐ Star · 🍴 Fork · 🔗 Share</strong><br>
   <a href="https://github.com/MilesCorporate/The-Wallpaper-Collection">MilesCorporate/The-Wallpaper-Collection</a>
 </p>
 
-*Eight years. Twenty-eight flat shelves. One clone — star it if it earns a place on your desktop.*
+*Eight years. Thirty-one flat shelves. One clone — star it if it earns a place on your desktop.*
 
-*八年积累 · 二十八个扁平文件夹 · 好用的话请 Star —— 你的一个点击，是下一个用户找到它的捷径。*
+*八年积累 · 三十一个扁平文件夹 · 好用的话请 Star —— 你的一个点击，是下一个用户找到它的捷径。*

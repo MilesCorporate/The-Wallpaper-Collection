@@ -13,6 +13,8 @@ The Wallpaper Collection/
 │   └── …
 ├── Phone Wallpapers/
 │   └── …
+├── Tablet Wallpapers/
+│   └── …
 └── README.md
 ```
 
@@ -27,16 +29,17 @@ The Wallpaper Collection/
 
 | Folder | Put here | Don't put here |
 |--------|----------|----------------|
-| `20xx Wallpaper/` | Desktop wallpaper art for that year | Phone wallpapers, avatars, logos, press kits |
-| `Phone Wallpapers/` | Portrait mobile wallpapers (iPhone, Android, Artemis II, misc) | Desktop or ultrawide art |
+| `20xx Wallpaper/` | Desktop wallpaper art for that year | Phone / tablet / ultrawide-only editions, avatars, logos, press kits |
+| `Phone Wallpapers/` | Portrait phone wallpapers (iPhone, Android, Artemis II, GTA VI `_phone` cuts, misc) | Desktop, tablet or ultrawide masters |
+| `Tablet Wallpapers/` | Explicitly iPad / tablet-labelled editions (GTA VI `_tablet` cuts, YTECHB iPad, Stokes `_iPad` HEIC, other iPad originals) | Desktop masters or phone-only images merely because they are vertical |
 | `Social Assets/` | Avatars, social banners, brand press kits | Anything you would actually set as a wallpaper |
-| `Ultrawide Wallpapers/` | Anything ≥ 2.05:1 and ≥ 2560×1000 | 16:9 desktop art |
-| Thematic vaults (`GTAVI_Artwork_Wallpapers`, `BugattiDestrier`, `Texture`, …) | Subject-specific sets | Random one-offs |
+| `Ultrawide Wallpapers/` | Anything ≥ 2.05:1 and ≥ 2560×1000, including GTA VI `_ultrawide` cuts | 16:9 desktop art |
+| Thematic vaults (`GTAVI_Artwork_Wallpapers`, `BugattiDestrier`, `Texture`, …) | Subject-specific desktop/neutral editions and companion originals | Explicit device-labelled variants, which belong in the matching device lane |
 
 ## Quality bar
 
 - **Desktop wallpapers:** at least **1920 px on the long edge**; 2560 px+ preferred. Anything below 1080p needs a reason.
-- **Phone wallpapers:** at least 1200 px on the long edge.
+- **Phone / tablet wallpapers:** at least 1200 px on the long edge.
 - No visible compression artifacts, no watermarks, no screenshot UI chrome.
 - Prefer the **largest original** you have; don't upscale.
 
@@ -52,7 +55,7 @@ The Wallpaper Collection/
 - When a sub-theme matters, put it **in the filename**, not in a folder (`Cyberpunk2077_Wallpapers_Arasaka_3840x2160_EN.webp`).
 - Spaces are tolerated in legacy files, but new files should use hyphens.
 
-**Imported sets keep their shipped filenames.** When a whole drop arrives with its own naming scheme (e.g. `GTAVI_Artwork_Wallpapers/Jason_Lucia_Rooftop_ultrawide.jpg`), keep it as-is — the set stays traceable to its source, and the size hint lives in the suffix. The naming rule above applies to new files you add yourself.
+**Imported sets keep their shipped filenames.** When a whole drop arrives with its own naming scheme, keep it as-is — the set stays traceable to its source, and the size hint lives in the suffix. The naming rule above applies to new files you add yourself. When a set has explicit device cuts, leave the filenames unchanged and file each cut in its device lane: `GTAVI_Artwork_Wallpapers/Jason_Lucia_Rooftop_ultrawide.jpg` belongs in `Ultrawide Wallpapers/`, its `_phone` companion in `Phone Wallpapers/`, and its `_tablet` companion in `Tablet Wallpapers/`. The non-device masters stay in the thematic vault.
 
 ## Formats
 
